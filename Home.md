@@ -12,7 +12,9 @@ FOROS is an open source ROS2 framework that can be used to provide redundancy fo
 
 ## Key Features
 ### Leader Election
-Nodes created using FOROS can have one of the following states: _Follower_, _Candidate_, or _Leader_, with a default state of _Follower_. If there is no _Leader_, the _Follower_ is changed to a _Candidate_ and the _Candidate_ receiving a majority of the votes becomes the _Leader_. The detailed state transition is like the state machine below.
+This framework makes it easy to organize nodes with the same mission into a cluster. Also, when a cluster is configured, one active node is automatically elected through consensus-based leader election. 
+
+Specifically, nodes created using FOROS can have one of the following states: _Follower_, _Candidate_, or _Leader_, with a default state of _Follower_. If there is no _Leader_, the _Follower_ is changed to a _Candidate_ and the _Candidate_ receiving a majority of the votes becomes the _Leader_. The detailed state transition is like the state machine below.
 
 ![image](https://user-images.githubusercontent.com/31328739/167350340-67d92257-2865-4e1d-b752-28e0b3677757.png)
 
