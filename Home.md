@@ -50,7 +50,6 @@ _example: Create 1 byte of data stored with the value 1 and use getter_
 auto command = akit::failover::foros::Command::make_shared(
     std::initializer_list<uint8_t>{1});
 command()->data(); // raw data getter
-command()->id();   // data index getter
 ```
 
 #### Data Commit API
